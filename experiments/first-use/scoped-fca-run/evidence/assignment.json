@@ -1,0 +1,13 @@
+{
+  "nonce": "1d55c016b87dc03ee65d6c0a5a193d23a53281d4038e96cc",
+  "writers": [
+    {
+      "id": "d54ad0b0d9",
+      "arm": "fca"
+    },
+    {
+      "id": "bd506da28f",
+      "arm": "facts"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+diff --git a/packages/excalidraw/eraser/index.ts b/packages/excalidraw/eraser/index.ts
+index 8d09b1aafc970fd41bf47a6067494676ebdd1ded..e58555f10afb9aa1c59aa19ebd91b90b0900e037 100644
+--- a/packages/excalidraw/eraser/index.ts
++++ b/packages/excalidraw/eraser/index.ts
+@@ -274,7 +274,17 @@ const eraserTest = (
+       (element.strokeWidth * 2) / zoom,
+     );
+ 
+-    return distanceToElement(element, elementsMap, lastPoint) <= tolerance;
++    // A fast swipe can cross the stroke without either sampled point near it.
++    return (
++      distanceToElement(element, elementsMap, lastPoint) <= tolerance ||
++      intersectElementWithLineSegment(
++        element,
++        elementsMap,
++        pathSegment,
++        0,
++        true,
++      ).length > 0
++    );
+   }
+ 
+   const boundTextElement = getBoundTextElement(element, elementsMap);
+diff --git a/packages/excalidraw/tests/eraser.test.tsx b/packages/excalidraw/tests/eraser.test.tsx
+new file mode 100644
+index 0000000000000000000000000000000000000000..1656af14dabdca2c45b17066a3dbe2b4bb67d877
+--- /dev/null
++++ b/packages/excalidraw/tests/eraser.test.tsx
+@@ -0,0 +1,45 @@
++import { pointFrom } from "@excalidraw/math";
++
++import { Excalidraw } from "../index";
++
++import { API } from "./helpers/api";
++import { Pointer, UI } from "./helpers/ui";
++import { render } from "./test-utils";
++
++describe("eraser", () => {
++  it("erases an arrow crossed between pointer events but leaves a locked arrow", async () => {
++    await render(<Excalidraw />);
++    API.setAppState({ width: 800, height: 600 });
++    const arrow = API.createElement({
++      type: "arrow",
++      x: 100,
++      y: 100,
++      width: 200,
++      height: 0,
++      points: [pointFrom(0, 0), pointFrom(200, 0)],
++    });
++    const lockedArrow = API.createElement({
++      type: "arrow",
++      x: 100,
++      y: 150,
++      width: 200,
++      height: 0,
++      points: [pointFrom(0, 0), pointFrom(200, 0)],
++      locked: true,
++    });
++    API.setElements([arrow, lockedArrow]);
++    UI.clickTool("eraser");
++
++    const mouse = new Pointer("mouse");
++    mouse.downAt(200, 50);
++    mouse.moveTo(200, 200);
++    mouse.upAt();
++
++    expect(window.h.elements.find(({ id }) => id === arrow.id)?.isDeleted).toBe(
++      true,
++    );
++    expect(
++      window.h.elements.find(({ id }) => id === lockedArrow.id)?.isDeleted,
++    ).toBe(false);
++  });
++});

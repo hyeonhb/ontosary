@@ -1,0 +1,13 @@
+{
+  "reason": "submitted",
+  "hold": false,
+  "usage": {
+    "input_tokens": 285901,
+    "cached_input_tokens": 13952,
+    "output_tokens": 2512,
+    "reasoning_output_tokens": 218
+  },
+  "seconds": 117.117,
+  "checkpointSha256": null,
+  "submissionSha256": "749da1af550cf5e0f72a7d5ff988efecf3f3902019a96b494c98f82070f739f1"
+}

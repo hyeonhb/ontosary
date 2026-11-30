@@ -1,0 +1,14 @@
+{
+  "patchSha256": "749da1af550cf5e0f72a7d5ff988efecf3f3902019a96b494c98f82070f739f1",
+  "paths": [
+    "packages/excalidraw/tests/eraser.test.tsx"
+  ],
+  "run": {
+    "exit": 1,
+    "timeout": false,
+    "bytes": 1734,
+    "output": "\n\u001b[1m\u001b[7m\u001b[36m RUN \u001b[39m\u001b[27m\u001b[22m \u001b[36mv3.0.6 \u001b[39m\u001b[90m/private/tmp/drawing-17pi9xpd/source\u001b[39m\n\n \u001b[31m❯\u001b[39m packages/excalidraw/tests/eraser.test.tsx \u001b[2m(\u001b[22m\u001b[2m1 test\u001b[22m\u001b[2m | \u001b[22m\u001b[31m1 failed\u001b[39m\u001b[2m)\u001b[22m\u001b[90m 125\u001b[2mms\u001b[22m\u001b[39m\n\u001b[31m   \u001b[31m×\u001b[31m eraser\u001b[2m > \u001b[22merases an arrow crossed between pointer events but leaves a locked arrow\u001b[90m 124\u001b[2mms\u001b[22m\u001b[31m\u001b[39m\n\u001b[31m     → expected false to be true // Object.is equality\u001b[39m\n\n\u001b[31m⎯⎯⎯⎯⎯⎯⎯\u001b[1m\u001b[7m Failed Tests 1 \u001b[27m\u001b[22m⎯⎯⎯⎯⎯⎯⎯\u001b[39m\n\n\u001b[31m\u001b[1m\u001b[7m FAIL \u001b[27m\u001b[22m\u001b[39m packages/excalidraw/tests/eraser.test.tsx\u001b[2m > \u001b[22meraser\u001b[2m > \u001b[22merases an arrow crossed between pointer events but leaves a locked arrow\n\u001b[31m\u001b[1mAssertionError\u001b[22m: expected false to be true // Object.is equality\u001b[39m\n\n\u001b[32m- Expected\u001b[39m\n\u001b[31m+ Received\u001b[39m\n\n\u001b[32m- true\u001b[39m\n\u001b[31m+ false\u001b[39m\n\n\u001b[36m \u001b[2m❯\u001b[22m packages/excalidraw/tests/eraser.test.tsx:\u001b[2m38:76\u001b[22m\u001b[39m\n    \u001b[90m 36| \u001b[39m    mouse\u001b[33m.\u001b[39m\u001b[34mupAt\u001b[39m()\u001b[33m;\u001b[39m\n    \u001b[90m 37| \u001b[39m\n    \u001b[90m 38| \u001b[39m    expect(window.h.elements.find(({ id }) => id === arrow.id)?.isDele…\n    \u001b[90m   | \u001b[39m                                                                           \u001b[31m^\u001b[39m\n    \u001b[90m 39| \u001b[39m      \u001b[35mtrue\u001b[39m\u001b[33m,\u001b[39m\n    \u001b[90m 40| \u001b[39m    )\u001b[33m;\u001b[39m\n\n\u001b[31m\u001b[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯\u001b[22m\u001b[39m\n\n\n\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[31m1 failed\u001b[39m\u001b[22m\u001b[90m (1)\u001b[39m\n\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[31m1 failed\u001b[39m\u001b[22m\u001b[90m (1)\u001b[39m\n\u001b[2m   Start at \u001b[22m 18:52:08\n\u001b[2m   Duration \u001b[22m 4.21s\u001b[2m (transform 2.24s, setup 281ms, collect 2.88s, tests 125ms, environment 645ms, prepare 74ms)\u001b[22m\n\n",
+    "seconds": 6.048
+  },
+  "secondsIncludingCopy": 31.702
+}
