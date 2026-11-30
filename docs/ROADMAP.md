@@ -1,5 +1,7 @@
 # 단계별 계획
 
+2026-11-30 기존 CLI로 Excalidraw 지우개 실증을 이어간다. 프로젝트의 타입 근거를 유지한 채 업무 질문에 맞춰 함수를 고르고, FCA 후보가 어떤 관계를 발견하거나 바로잡는 데 기여했는지 확인한다. Agent Skill·MCP를 통한 연동은 발표를 준비하며 제품화할 때 검토한다.
+
 2026-11-28 [화살표 비교 리뷰](reviews/2026-11-28-excalidraw-arrow-comparison-independent-review.md)로 이 회차를 마감했다. 다음 논의는 기존 우선순위에 따라 원 프로젝트의 타입 근거를 유지하면서 업무 질문에 맞는 FCA 함수 범위를 지정하는 설계다.
 
 2026-11-28 다음은 [Excalidraw 화살표 패치 비교 실행](reviews/2026-11-28-excalidraw-arrow-comparison-instructions.md)이다. 여섯 독립 세션에서 동결 기록의 수정 성공·비용을 관찰하고 결과를 리뷰한다.
