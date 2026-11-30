@@ -1,0 +1,61 @@
+{
+  "patchSha256": "749da1af550cf5e0f72a7d5ff988efecf3f3902019a96b494c98f82070f739f1",
+  "complete": true,
+  "applied": true,
+  "run": {
+    "exit": 0,
+    "timeout": false,
+    "bytes": 1239,
+    "output": "\n\u001b[1m\u001b[7m\u001b[36m RUN \u001b[39m\u001b[27m\u001b[22m \u001b[36mv3.0.6 \u001b[39m\u001b[90m/private/tmp/drawing-rl30eb_m/source\u001b[39m\n\n\u001b[90mstdout\u001b[2m | packages/excalidraw/tests/fast-arrow.test.tsx\u001b[2m > \u001b[22m\u001b[2mobserves one crossing drag (off-path control: false)\n\u001b[22m\u001b[39mARROW_SCENE [{\"id\":\"ordinary\",\"deleted\":true,\"live\":false},{\"id\":\"locked\",\"deleted\":false,\"live\":true}]\n\n\u001b[90mstdout\u001b[2m | packages/excalidraw/tests/fast-arrow.test.tsx\u001b[2m > \u001b[22m\u001b[2mobserves one crossing drag (off-path control: true)\n\u001b[22m\u001b[39mARROW_SCENE [{\"id\":\"ordinary\",\"deleted\":true,\"live\":false},{\"id\":\"locked\",\"deleted\":false,\"live\":true},{\"id\":\"off-path\",\"deleted\":false,\"live\":true}]\n\n \u001b[32m✓\u001b[39m packages/excalidraw/tests/fast-arrow.test.tsx \u001b[2m(\u001b[22m\u001b[2m2 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[90m 176\u001b[2mms\u001b[22m\u001b[39m\n \u001b[32m✓\u001b[39m packages/excalidraw/tests/lasso.test.tsx \u001b[2m(\u001b[22m\u001b[2m6 tests\u001b[22m\u001b[2m)\u001b[22m\u001b[33m 416\u001b[2mms\u001b[22m\u001b[39m\n\n\u001b[2m Test Files \u001b[22m \u001b[1m\u001b[32m2 passed\u001b[39m\u001b[22m\u001b[90m (2)\u001b[39m\n\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m8 passed\u001b[39m\u001b[22m\u001b[90m (8)\u001b[39m\n\u001b[2m   Start at \u001b[22m 18:53:03\n\u001b[2m   Duration \u001b[22m 3.42s\u001b[2m (transform 1.95s, setup 297ms, collect 4.62s, tests 592ms, environment 687ms, prepare 90ms)\u001b[22m\n\nJSON report written to /private/tmp/drawing-rl30eb_m/tmp/vitest.json\n",
+    "seconds": 4.824
+  },
+  "scenes": [
+    [
+      {
+        "id": "ordinary",
+        "deleted": true,
+        "live": false
+      },
+      {
+        "id": "locked",
+        "deleted": false,
+        "live": true
+      }
+    ],
+    [
+      {
+        "id": "ordinary",
+        "deleted": true,
+        "live": false
+      },
+      {
+        "id": "locked",
+        "deleted": false,
+        "live": true
+      },
+      {
+        "id": "off-path",
+        "deleted": false,
+        "live": true
+      }
+    ]
+  ],
+  "lasso": [
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed",
+    "passed"
+  ],
+  "probe": [
+    "passed",
+    "passed"
+  ],
+  "actions": {
+    "ordinary": true,
+    "locked": true,
+    "off-path": true
+  },
+  "secondsIncludingCopy": 21.265
+}
