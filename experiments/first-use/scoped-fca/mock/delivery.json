@@ -1,0 +1,81 @@
+{
+  "mode": "scripted mock, loopback only",
+  "participantModelCalls": 0,
+  "system": "Use only the public prompt and action history. Return one JSON action.",
+  "nativeTools": [],
+  "wireRoles": [
+    "developer",
+    "user"
+  ],
+  "writers": {
+    "facts": {
+      "initial": [
+        "functions.json",
+        "7e24ace8f11c371527a944d27d1d4bfc3d48706b"
+      ],
+      "continuation": {
+        "task": "드래그 중 어떤 요소가 삭제 대기에 들어가고, 실제 삭제는 언제 확정되는가?",
+        "instructions": "작업 사본을 조사할 수 있습니다. 매번 JSON 한 개로 요청하세요. {\"op\":\"shell\",\"command\":\"...\"}은 저장소 루트에서 명령을 실행합니다. 공통 함수·속성·선언 위치는 ../input/functions.json에 있습니다. 다른 소스와 테스트도 확인할 수 있습니다. 우선 {\"op\":\"checkpoint\",\"text\":\"...\"}로 지금까지 확인한 관계·예외·근거 위치와 남은 질문을 남기세요.",
+        "history": [
+          {
+            "action": {
+              "op": "checkpoint",
+              "text": "모의 중간 기록"
+            },
+            "reply": "조사를 계속하고 {\"op\":\"submit\",\"text\":\"...\"}로 동료를 위한 첫 기록을 제출하세요. 각 주장에 성립 조건과 소스 또는 테스트 위치를 적어 주세요."
+          }
+        ]
+      },
+      "continuationSha256": "d0f058c8308f7c890e3ae73e889e9e7b282f6dbc53ae09ffbbebeb91f6a81e4b",
+      "filesAfterCheckpoint": {
+        "functions.json": "79f08f7665bb8c072b89e63b40d80cd7d64939ffe3e57f828c49e45a488abc58"
+      },
+      "outsideModuleRead": "9719:        this.eraseElements();"
+    },
+    "fca": {
+      "initial": [
+        "functions.json",
+        "7e24ace8f11c371527a944d27d1d4bfc3d48706b"
+      ],
+      "continuation": {
+        "task": "드래그 중 어떤 요소가 삭제 대기에 들어가고, 실제 삭제는 언제 확정되는가?",
+        "instructions": "작업 사본을 조사할 수 있습니다. 매번 JSON 한 개로 요청하세요. {\"op\":\"shell\",\"command\":\"...\"}은 저장소 루트에서 명령을 실행합니다. 공통 함수·속성·선언 위치는 ../input/functions.json에 있습니다. 다른 소스와 테스트도 확인할 수 있습니다. 우선 {\"op\":\"checkpoint\",\"text\":\"...\"}로 지금까지 확인한 관계·예외·근거 위치와 남은 질문을 남기세요.",
+        "history": [
+          {
+            "action": {
+              "op": "checkpoint",
+              "text": "모의 중간 기록"
+            },
+            "reply": "조사를 계속하고 {\"op\":\"submit\",\"text\":\"...\"}로 동료를 위한 첫 기록을 제출하세요. 각 주장에 성립 조건과 소스 또는 테스트 위치를 적어 주세요. 추가로 ../input/candidates.json에서 같은 사실을 묶은 미검토 후보를 확인할 수 있습니다."
+          }
+        ]
+      },
+      "continuationSha256": "652d5f47b9a557855c1ebd5a886ac311f67672668c343916edb08d3bed966340",
+      "filesAfterCheckpoint": {
+        "candidates.json": "afea2ca64295ba2b89faead5c3e5f41cd3bec28fc8fa7b8edadd01115ddc4b8c",
+        "functions.json": "79f08f7665bb8c072b89e63b40d80cd7d64939ffe3e57f828c49e45a488abc58"
+      },
+      "outsideModuleRead": "9719:        this.eraseElements();"
+    }
+  },
+  "writerStartSha256": "2d6c895c61b121b489d9ab27868d59b59ef09a0483e2a0b3c28d06865ed8d8de",
+  "followup": {
+    "missingFcaNote": "no follow-up allocation",
+    "selected": "fca/first.md",
+    "mockNoteSha256": "62ab289a09d2f18857b34994c5d41cb77a88a13b2be47cd0d02b25477c406f68",
+    "wireSha256": "3eb63c27a7eb6ca2ed0a814c58988b480b8c02ad027c578b94579799e8e0e77a",
+    "initialStatus": "",
+    "history": [
+      "1"
+    ],
+    "trackedBlob": "b1563aedbba39ce01359129c722e822ac8fd26b5",
+    "changedFromUpstream": [
+      "dev-docs/docs/codebase/eraser.md"
+    ],
+    "scriptedSearch": {
+      "filenameOnly": "dev-docs/docs/codebase/eraser.md\n",
+      "matchingBody": "dev-docs/docs/codebase/eraser.md:1:모의 기록입니다. eraser 리허설 본문 표식.\n",
+      "sourceEvidence": "104:      (el) => !el.locked,\n"
+    }
+  }
+}

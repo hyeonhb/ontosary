@@ -1,0 +1,1070 @@
+{
+  "functionCoordinateBase": "packages/excalidraw",
+  "declarationCoordinateBase": ".",
+  "functions": [
+    {
+      "id": "eraser/index.ts:1037:<anonymous>",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "<anonymous>",
+        "start": {
+          "line": 29,
+          "column": 3,
+          "offset": 1037
+        },
+        "end": {
+          "line": 53,
+          "column": 4,
+          "offset": 1752
+        }
+      },
+      "attributes": [
+        "returns:EraserTrail",
+        "type:packages/excalidraw/animation-frame-handler.ts:159:AnimationFrameHandler",
+        "type:packages/excalidraw/components/App.tsx:14878:App",
+        "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:1226:<anonymous>",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "<anonymous>",
+        "start": {
+          "line": 34,
+          "column": 20,
+          "offset": 1226
+        },
+        "end": {
+          "line": 47,
+          "column": 8,
+          "offset": 1608
+        }
+      },
+      "attributes": [
+        "property:node_modules/@excalidraw/laser-pointer/dist/types.d.ts:143:currentIndex",
+        "property:node_modules/@excalidraw/laser-pointer/dist/types.d.ts:169:totalLength",
+        "property:node_modules/@excalidraw/laser-pointer/dist/types.d.ts:94:pressure",
+        "property:node_modules/typescript/lib/lib.dom.d.ts:448585:now",
+        "property:node_modules/typescript/lib/lib.es5.d.ts:28871:max",
+        "property:node_modules/typescript/lib/lib.es5.d.ts:29057:min",
+        "returns:number",
+        "type:node_modules/@excalidraw/laser-pointer/dist/types.d.ts:55:SizeMappingDetails",
+        "type:node_modules/typescript/lib/lib.dom.d.ts:447730:Performance",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:26119:Math"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:1622:<anonymous>",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "<anonymous>",
+        "start": {
+          "line": 48,
+          "column": 13,
+          "offset": 1622
+        },
+        "end": {
+          "line": 51,
+          "column": 39,
+          "offset": 1739
+        }
+      },
+      "attributes": [
+        "property:node_modules/@types/react/ts5.0/index.d.ts:32066:state",
+        "property:packages/common/src/constants.ts:5977:LIGHT",
+        "property:packages/excalidraw/types.ts:11591:theme",
+        "returns:\"rgba(0, 0, 0, 0.2)\" | \"rgba(255, 255, 255, 0.2)\"",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:74967:Readonly",
+        "type:packages/excalidraw/components/App.tsx:14878:App"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:1756:startPath",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "startPath",
+        "start": {
+          "line": 55,
+          "column": 3,
+          "offset": 1756
+        },
+        "end": {
+          "line": 59,
+          "column": 4,
+          "offset": 1880
+        }
+      },
+      "attributes": [
+        "property:node_modules/typescript/lib/lib.es2015.collection.d.ts:3583:clear",
+        "property:packages/excalidraw/animated-trail.ts:2738:startPath",
+        "property:packages/excalidraw/eraser/index.ts:5178:endPath",
+        "property:packages/excalidraw/eraser/index.ts:900:elementsToErase",
+        "returns:void",
+        "type:node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set",
+        "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+        "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:1884:addPointToPath",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "addPointToPath",
+        "start": {
+          "line": 61,
+          "column": 3,
+          "offset": 1884
+        },
+        "end": {
+          "line": 67,
+          "column": 4,
+          "offset": 2075
+        }
+      },
+      "attributes": [
+        "property:packages/excalidraw/animated-trail.ts:2915:addPointToPath",
+        "property:packages/excalidraw/eraser/index.ts:2079:updateElementsToBeErased",
+        "returns:string[]",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:58413:Array",
+        "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+        "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:2079:updateElementsToBeErased",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "updateElementsToBeErased",
+        "start": {
+          "line": 69,
+          "column": 3,
+          "offset": 2079
+        },
+        "end": {
+          "line": 169,
+          "column": 4,
+          "offset": 5174
+        }
+      },
+      "attributes": [
+        "property:node_modules/@excalidraw/laser-pointer/dist/types.d.ts:749:originalPoints",
+        "property:node_modules/typescript/lib/lib.es2015.collection.d.ts:3555:add",
+        "property:node_modules/typescript/lib/lib.es2015.collection.d.ts:3794:delete",
+        "property:node_modules/typescript/lib/lib.es2015.collection.d.ts:4157:has",
+        "property:node_modules/typescript/lib/lib.es2015.core.d.ts:3633:from",
+        "property:node_modules/typescript/lib/lib.es2022.array.d.ts:1348:at",
+        "property:node_modules/typescript/lib/lib.es5.d.ts:54240:filter",
+        "property:node_modules/typescript/lib/lib.es5.d.ts:58568:length",
+        "property:node_modules/typescript/lib/lib.es5.d.ts:66558:map",
+        "property:packages/element/src/Scene.ts:4343:getNonDeletedElementsMap",
+        "property:packages/element/src/types.ts:1291:id",
+        "property:packages/element/src/types.ts:2641:groupIds",
+        "property:packages/element/src/types.ts:8056:containerId",
+        "property:packages/excalidraw/animated-trail.ts:1067:app",
+        "property:packages/excalidraw/animated-trail.ts:3320:getCurrentTrail",
+        "property:packages/excalidraw/components/App.tsx:15244:scene",
+        "property:packages/excalidraw/components/App.tsx:15319:visibleElements",
+        "property:packages/excalidraw/eraser/index.ts:900:elementsToErase",
+        "property:packages/excalidraw/eraser/index.ts:969:groupsToErase",
+        "returns:string[]",
+        "type:node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:48632:ReadonlyArray",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:58413:Array",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:70992:ArrayConstructor",
+        "type:packages/element/src/Scene.ts:2884:Scene",
+        "type:packages/element/src/types.ts:6073:ExcalidrawElement",
+        "type:packages/element/src/types.ts:6769:NonDeletedExcalidrawElement",
+        "type:packages/element/src/types.ts:8003:ExcalidrawTextElementWithContainer",
+        "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+        "type:packages/excalidraw/components/App.tsx:14878:App",
+        "type:packages/excalidraw/eraser/index.ts:849:EraserTrail",
+        "type:packages/math/src/types.ts:667:GlobalPoint"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:2247:<anonymous>",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "<anonymous>",
+        "start": {
+          "line": 73,
+          "column": 31,
+          "offset": 2247
+        },
+        "end": {
+          "line": 73,
+          "column": 72,
+          "offset": 2288
+        }
+      },
+      "attributes": [
+        "returns:GlobalPoint",
+        "type:node_modules/@excalidraw/laser-pointer/dist/types.d.ts:0:Point",
+        "type:packages/math/src/types.ts:667:GlobalPoint"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:2694:<anonymous>",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "<anonymous>",
+        "start": {
+          "line": 87,
+          "column": 7,
+          "offset": 2694
+        },
+        "end": {
+          "line": 87,
+          "column": 25,
+          "offset": 2712
+        }
+      },
+      "attributes": [
+        "property:packages/element/src/types.ts:2898:locked",
+        "returns:boolean",
+        "type:packages/element/src/types.ts:6769:NonDeletedExcalidrawElement"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:5178:endPath",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "endPath",
+        "start": {
+          "line": 171,
+          "column": 3,
+          "offset": 5178
+        },
+        "end": {
+          "line": 176,
+          "column": 4,
+          "offset": 5311
+        }
+      },
+      "attributes": [
+        "property:node_modules/typescript/lib/lib.es2015.collection.d.ts:3583:clear",
+        "property:packages/excalidraw/animated-trail.ts:3078:endPath",
+        "property:packages/excalidraw/animated-trail.ts:3377:clearTrails",
+        "property:packages/excalidraw/eraser/index.ts:900:elementsToErase",
+        "property:packages/excalidraw/eraser/index.ts:969:groupsToErase",
+        "returns:void",
+        "type:node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set",
+        "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+        "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+      ]
+    },
+    {
+      "id": "eraser/index.ts:5334:eraserTest",
+      "evidence": {
+        "file": "eraser/index.ts",
+        "symbol": "eraserTest",
+        "start": {
+          "line": 179,
+          "column": 20,
+          "offset": 5334
+        },
+        "end": {
+          "line": 209,
+          "column": 2,
+          "offset": 6082
+        }
+      },
+      "attributes": [
+        "property:node_modules/typescript/lib/lib.es5.d.ts:58568:length",
+        "returns:boolean",
+        "type:node_modules/typescript/lib/lib.es5.d.ts:58413:Array",
+        "type:packages/element/src/types.ts:11399:ElementsMap",
+        "type:packages/element/src/types.ts:6073:ExcalidrawElement",
+        "type:packages/math/src/types.ts:1332:LineSegment",
+        "type:packages/math/src/types.ts:667:GlobalPoint"
+      ]
+    }
+  ],
+  "declarations": {
+    "packages/excalidraw/animation-frame-handler.ts:159:AnimationFrameHandler": {
+      "file": "packages/excalidraw/animation-frame-handler.ts",
+      "symbol": "AnimationFrameHandler",
+      "start": {
+        "line": 8,
+        "column": 1,
+        "offset": 159
+      },
+      "end": {
+        "line": 79,
+        "column": 2,
+        "offset": 1764
+      }
+    },
+    "packages/excalidraw/components/App.tsx:14878:App": {
+      "file": "packages/excalidraw/components/App.tsx",
+      "symbol": "App",
+      "start": {
+        "line": 564,
+        "column": 1,
+        "offset": 14878
+      },
+      "end": {
+        "line": 11373,
+        "column": 2,
+        "offset": 360644
+      }
+    },
+    "packages/excalidraw/eraser/index.ts:849:EraserTrail": {
+      "file": "packages/excalidraw/eraser/index.ts",
+      "symbol": "EraserTrail",
+      "start": {
+        "line": 25,
+        "column": 1,
+        "offset": 849
+      },
+      "end": {
+        "line": 177,
+        "column": 2,
+        "offset": 5313
+      }
+    },
+    "node_modules/typescript/lib/lib.dom.d.ts:447730:Performance": {
+      "file": "node_modules/typescript/lib/lib.dom.d.ts",
+      "symbol": "Performance",
+      "start": {
+        "line": 10629,
+        "column": 1,
+        "offset": 447730
+      },
+      "end": {
+        "line": 10652,
+        "column": 2,
+        "offset": 449325
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:26119:Math": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "Math",
+      "start": {
+        "line": 637,
+        "column": 1,
+        "offset": 26119
+      },
+      "end": {
+        "line": 744,
+        "column": 2,
+        "offset": 30075
+      }
+    },
+    "node_modules/@excalidraw/laser-pointer/dist/types.d.ts:55:SizeMappingDetails": {
+      "file": "node_modules/@excalidraw/laser-pointer/dist/types.d.ts",
+      "symbol": "SizeMappingDetails",
+      "start": {
+        "line": 2,
+        "column": 1,
+        "offset": 55
+      },
+      "end": {
+        "line": 7,
+        "column": 3,
+        "offset": 192
+      }
+    },
+    "node_modules/typescript/lib/lib.dom.d.ts:448585:now": {
+      "file": "node_modules/typescript/lib/lib.dom.d.ts",
+      "symbol": "now",
+      "start": {
+        "line": 10645,
+        "column": 5,
+        "offset": 448585
+      },
+      "end": {
+        "line": 10645,
+        "column": 32,
+        "offset": 448612
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:28871:max": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "max",
+      "start": {
+        "line": 710,
+        "column": 5,
+        "offset": 28871
+      },
+      "end": {
+        "line": 710,
+        "column": 38,
+        "offset": 28904
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:29057:min": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "min",
+      "start": {
+        "line": 715,
+        "column": 5,
+        "offset": 29057
+      },
+      "end": {
+        "line": 715,
+        "column": 38,
+        "offset": 29090
+      }
+    },
+    "node_modules/@excalidraw/laser-pointer/dist/types.d.ts:143:currentIndex": {
+      "file": "node_modules/@excalidraw/laser-pointer/dist/types.d.ts",
+      "symbol": "currentIndex",
+      "start": {
+        "line": 5,
+        "column": 5,
+        "offset": 143
+      },
+      "end": {
+        "line": 5,
+        "column": 26,
+        "offset": 164
+      }
+    },
+    "node_modules/@excalidraw/laser-pointer/dist/types.d.ts:169:totalLength": {
+      "file": "node_modules/@excalidraw/laser-pointer/dist/types.d.ts",
+      "symbol": "totalLength",
+      "start": {
+        "line": 6,
+        "column": 5,
+        "offset": 169
+      },
+      "end": {
+        "line": 6,
+        "column": 25,
+        "offset": 189
+      }
+    },
+    "node_modules/@excalidraw/laser-pointer/dist/types.d.ts:94:pressure": {
+      "file": "node_modules/@excalidraw/laser-pointer/dist/types.d.ts",
+      "symbol": "pressure",
+      "start": {
+        "line": 3,
+        "column": 5,
+        "offset": 94
+      },
+      "end": {
+        "line": 3,
+        "column": 22,
+        "offset": 111
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:74967:Readonly": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "Readonly",
+      "start": {
+        "line": 1576,
+        "column": 1,
+        "offset": 74967
+      },
+      "end": {
+        "line": 1578,
+        "column": 3,
+        "offset": 75027
+      }
+    },
+    "node_modules/@types/react/ts5.0/index.d.ts:32066:state": {
+      "file": "node_modules/@types/react/ts5.0/index.d.ts",
+      "symbol": "state",
+      "start": {
+        "line": 959,
+        "column": 9,
+        "offset": 32066
+      },
+      "end": {
+        "line": 959,
+        "column": 28,
+        "offset": 32085
+      }
+    },
+    "packages/common/src/constants.ts:5977:LIGHT": {
+      "file": "packages/common/src/constants.ts",
+      "symbol": "LIGHT",
+      "start": {
+        "line": 205,
+        "column": 3,
+        "offset": 5977
+      },
+      "end": {
+        "line": 205,
+        "column": 17,
+        "offset": 5991
+      }
+    },
+    "packages/excalidraw/types.ts:11591:theme": {
+      "file": "packages/excalidraw/types.ts",
+      "symbol": "theme",
+      "start": {
+        "line": 381,
+        "column": 3,
+        "offset": 11591
+      },
+      "end": {
+        "line": 381,
+        "column": 16,
+        "offset": 11604
+      }
+    },
+    "node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set": {
+      "file": "node_modules/typescript/lib/lib.es2015.collection.d.ts",
+      "symbol": "Set",
+      "start": {
+        "line": 92,
+        "column": 1,
+        "offset": 3437
+      },
+      "end": {
+        "line": 116,
+        "column": 2,
+        "offset": 4286
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:737:AnimatedTrail": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "AnimatedTrail",
+      "start": {
+        "line": 30,
+        "column": 1,
+        "offset": 737
+      },
+      "end": {
+        "line": 198,
+        "column": 2,
+        "offset": 5181
+      }
+    },
+    "node_modules/typescript/lib/lib.es2015.collection.d.ts:3583:clear": {
+      "file": "node_modules/typescript/lib/lib.es2015.collection.d.ts",
+      "symbol": "clear",
+      "start": {
+        "line": 98,
+        "column": 5,
+        "offset": 3583
+      },
+      "end": {
+        "line": 98,
+        "column": 19,
+        "offset": 3597
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:2738:startPath": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "startPath",
+      "start": {
+        "line": 96,
+        "column": 3,
+        "offset": 2738
+      },
+      "end": {
+        "line": 102,
+        "column": 4,
+        "offset": 2911
+      }
+    },
+    "packages/excalidraw/eraser/index.ts:5178:endPath": {
+      "file": "packages/excalidraw/eraser/index.ts",
+      "symbol": "endPath",
+      "start": {
+        "line": 171,
+        "column": 3,
+        "offset": 5178
+      },
+      "end": {
+        "line": 176,
+        "column": 4,
+        "offset": 5311
+      }
+    },
+    "packages/excalidraw/eraser/index.ts:900:elementsToErase": {
+      "file": "packages/excalidraw/eraser/index.ts",
+      "symbol": "elementsToErase",
+      "start": {
+        "line": 26,
+        "column": 3,
+        "offset": 900
+      },
+      "end": {
+        "line": 26,
+        "column": 69,
+        "offset": 966
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:58413:Array": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "Array",
+      "start": {
+        "line": 1300,
+        "column": 1,
+        "offset": 58413
+      },
+      "end": {
+        "line": 1482,
+        "column": 2,
+        "offset": 70988
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:2915:addPointToPath": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "addPointToPath",
+      "start": {
+        "line": 104,
+        "column": 3,
+        "offset": 2915
+      },
+      "end": {
+        "line": 109,
+        "column": 4,
+        "offset": 3074
+      }
+    },
+    "packages/excalidraw/eraser/index.ts:2079:updateElementsToBeErased": {
+      "file": "packages/excalidraw/eraser/index.ts",
+      "symbol": "updateElementsToBeErased",
+      "start": {
+        "line": 69,
+        "column": 3,
+        "offset": 2079
+      },
+      "end": {
+        "line": 169,
+        "column": 4,
+        "offset": 5174
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:48632:ReadonlyArray": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "ReadonlyArray",
+      "start": {
+        "line": 1166,
+        "column": 1,
+        "offset": 48632
+      },
+      "end": {
+        "line": 1291,
+        "column": 2,
+        "offset": 58230
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:70992:ArrayConstructor": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "ArrayConstructor",
+      "start": {
+        "line": 1484,
+        "column": 1,
+        "offset": 70992
+      },
+      "end": {
+        "line": 1493,
+        "column": 2,
+        "offset": 71308
+      }
+    },
+    "packages/element/src/Scene.ts:2884:Scene": {
+      "file": "packages/element/src/Scene.ts",
+      "symbol": "Scene",
+      "start": {
+        "line": 108,
+        "column": 1,
+        "offset": 2884
+      },
+      "end": {
+        "line": 468,
+        "column": 2,
+        "offset": 13241
+      }
+    },
+    "packages/element/src/types.ts:6073:ExcalidrawElement": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "ExcalidrawElement",
+      "start": {
+        "line": 206,
+        "column": 1,
+        "offset": 6073
+      },
+      "end": {
+        "line": 216,
+        "column": 33,
+        "offset": 6391
+      }
+    },
+    "packages/element/src/types.ts:6769:NonDeletedExcalidrawElement": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "NonDeletedExcalidrawElement",
+      "start": {
+        "line": 233,
+        "column": 1,
+        "offset": 6769
+      },
+      "end": {
+        "line": 233,
+        "column": 73,
+        "offset": 6841
+      }
+    },
+    "packages/element/src/types.ts:8003:ExcalidrawTextElementWithContainer": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "ExcalidrawTextElementWithContainer",
+      "start": {
+        "line": 276,
+        "column": 1,
+        "offset": 8003
+      },
+      "end": {
+        "line": 278,
+        "column": 27,
+        "offset": 8126
+      }
+    },
+    "packages/math/src/types.ts:667:GlobalPoint": {
+      "file": "packages/math/src/types.ts",
+      "symbol": "GlobalPoint",
+      "start": {
+        "line": 34,
+        "column": 1,
+        "offset": 667
+      },
+      "end": {
+        "line": 36,
+        "column": 3,
+        "offset": 759
+      }
+    },
+    "node_modules/typescript/lib/lib.es2015.collection.d.ts:3555:add": {
+      "file": "node_modules/typescript/lib/lib.es2015.collection.d.ts",
+      "symbol": "add",
+      "start": {
+        "line": 96,
+        "column": 5,
+        "offset": 3555
+      },
+      "end": {
+        "line": 96,
+        "column": 25,
+        "offset": 3575
+      }
+    },
+    "node_modules/typescript/lib/lib.es2015.collection.d.ts:3794:delete": {
+      "file": "node_modules/typescript/lib/lib.es2015.collection.d.ts",
+      "symbol": "delete",
+      "start": {
+        "line": 103,
+        "column": 5,
+        "offset": 3794
+      },
+      "end": {
+        "line": 103,
+        "column": 31,
+        "offset": 3820
+      }
+    },
+    "node_modules/typescript/lib/lib.es2015.collection.d.ts:4157:has": {
+      "file": "node_modules/typescript/lib/lib.es2015.collection.d.ts",
+      "symbol": "has",
+      "start": {
+        "line": 111,
+        "column": 5,
+        "offset": 4157
+      },
+      "end": {
+        "line": 111,
+        "column": 28,
+        "offset": 4180
+      }
+    },
+    "node_modules/typescript/lib/lib.es2015.core.d.ts:3633:from": {
+      "file": "node_modules/typescript/lib/lib.es2015.core.d.ts",
+      "symbol": "from",
+      "start": {
+        "line": 72,
+        "column": 5,
+        "offset": 3633
+      },
+      "end": {
+        "line": 72,
+        "column": 43,
+        "offset": 3671
+      }
+    },
+    "node_modules/typescript/lib/lib.es2022.array.d.ts:1348:at": {
+      "file": "node_modules/typescript/lib/lib.es2022.array.d.ts",
+      "symbol": "at",
+      "start": {
+        "line": 34,
+        "column": 5,
+        "offset": 1348
+      },
+      "end": {
+        "line": 34,
+        "column": 38,
+        "offset": 1381
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:54240:filter": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "filter",
+      "start": {
+        "line": 1256,
+        "column": 5,
+        "offset": 54240
+      },
+      "end": {
+        "line": 1256,
+        "column": 118,
+        "offset": 54353
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:58568:length": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "length",
+      "start": {
+        "line": 1304,
+        "column": 5,
+        "offset": 58568
+      },
+      "end": {
+        "line": 1304,
+        "column": 20,
+        "offset": 58583
+      }
+    },
+    "node_modules/typescript/lib/lib.es5.d.ts:66558:map": {
+      "file": "node_modules/typescript/lib/lib.es5.d.ts",
+      "symbol": "map",
+      "start": {
+        "line": 1441,
+        "column": 5,
+        "offset": 66558
+      },
+      "end": {
+        "line": 1441,
+        "column": 88,
+        "offset": 66641
+      }
+    },
+    "node_modules/@excalidraw/laser-pointer/dist/types.d.ts:749:originalPoints": {
+      "file": "node_modules/@excalidraw/laser-pointer/dist/types.d.ts",
+      "symbol": "originalPoints",
+      "start": {
+        "line": 25,
+        "column": 5,
+        "offset": 749
+      },
+      "end": {
+        "line": 25,
+        "column": 29,
+        "offset": 773
+      }
+    },
+    "packages/element/src/Scene.ts:4343:getNonDeletedElementsMap": {
+      "file": "packages/element/src/Scene.ts",
+      "symbol": "getNonDeletedElementsMap",
+      "start": {
+        "line": 147,
+        "column": 3,
+        "offset": 4343
+      },
+      "end": {
+        "line": 149,
+        "column": 4,
+        "offset": 4414
+      }
+    },
+    "packages/element/src/types.ts:1291:id": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "id",
+      "start": {
+        "line": 41,
+        "column": 3,
+        "offset": 1291
+      },
+      "end": {
+        "line": 41,
+        "column": 14,
+        "offset": 1302
+      }
+    },
+    "packages/element/src/types.ts:2641:groupIds": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "groupIds",
+      "start": {
+        "line": 73,
+        "column": 3,
+        "offset": 2641
+      },
+      "end": {
+        "line": 73,
+        "column": 32,
+        "offset": 2670
+      }
+    },
+    "packages/element/src/types.ts:8056:containerId": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "containerId",
+      "start": {
+        "line": 277,
+        "column": 3,
+        "offset": 8056
+      },
+      "end": {
+        "line": 277,
+        "column": 46,
+        "offset": 8099
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:1067:app": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "app",
+      "start": {
+        "line": 40,
+        "column": 5,
+        "offset": 1067
+      },
+      "end": {
+        "line": 40,
+        "column": 23,
+        "offset": 1085
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:3320:getCurrentTrail": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "getCurrentTrail",
+      "start": {
+        "line": 121,
+        "column": 3,
+        "offset": 3320
+      },
+      "end": {
+        "line": 123,
+        "column": 4,
+        "offset": 3373
+      }
+    },
+    "packages/excalidraw/components/App.tsx:15244:scene": {
+      "file": "packages/excalidraw/components/App.tsx",
+      "symbol": "scene",
+      "start": {
+        "line": 574,
+        "column": 3,
+        "offset": 15244
+      },
+      "end": {
+        "line": 574,
+        "column": 23,
+        "offset": 15264
+      }
+    },
+    "packages/excalidraw/components/App.tsx:15319:visibleElements": {
+      "file": "packages/excalidraw/components/App.tsx",
+      "symbol": "visibleElements",
+      "start": {
+        "line": 577,
+        "column": 3,
+        "offset": 15319
+      },
+      "end": {
+        "line": 577,
+        "column": 66,
+        "offset": 15382
+      }
+    },
+    "packages/excalidraw/eraser/index.ts:969:groupsToErase": {
+      "file": "packages/excalidraw/eraser/index.ts",
+      "symbol": "groupsToErase",
+      "start": {
+        "line": 27,
+        "column": 3,
+        "offset": 969
+      },
+      "end": {
+        "line": 27,
+        "column": 67,
+        "offset": 1033
+      }
+    },
+    "node_modules/@excalidraw/laser-pointer/dist/types.d.ts:0:Point": {
+      "file": "node_modules/@excalidraw/laser-pointer/dist/types.d.ts",
+      "symbol": "Point",
+      "start": {
+        "line": 1,
+        "column": 1,
+        "offset": 0
+      },
+      "end": {
+        "line": 1,
+        "column": 55,
+        "offset": 54
+      }
+    },
+    "packages/element/src/types.ts:2898:locked": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "locked",
+      "start": {
+        "line": 80,
+        "column": 3,
+        "offset": 2898
+      },
+      "end": {
+        "line": 80,
+        "column": 19,
+        "offset": 2914
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:3078:endPath": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "endPath",
+      "start": {
+        "line": 111,
+        "column": 3,
+        "offset": 3078
+      },
+      "end": {
+        "line": 119,
+        "column": 4,
+        "offset": 3316
+      }
+    },
+    "packages/excalidraw/animated-trail.ts:3377:clearTrails": {
+      "file": "packages/excalidraw/animated-trail.ts",
+      "symbol": "clearTrails",
+      "start": {
+        "line": 125,
+        "column": 3,
+        "offset": 3377
+      },
+      "end": {
+        "line": 129,
+        "column": 4,
+        "offset": 3476
+      }
+    },
+    "packages/element/src/types.ts:11399:ElementsMap": {
+      "file": "packages/element/src/types.ts",
+      "symbol": "ElementsMap",
+      "start": {
+        "line": 394,
+        "column": 1,
+        "offset": 11399
+      },
+      "end": {
+        "line": 394,
+        "column": 75,
+        "offset": 11473
+      }
+    },
+    "packages/math/src/types.ts:1332:LineSegment": {
+      "file": "packages/math/src/types.ts",
+      "symbol": "LineSegment",
+      "start": {
+        "line": 60,
+        "column": 1,
+        "offset": 1332
+      },
+      "end": {
+        "line": 62,
+        "column": 3,
+        "offset": 1449
+      }
+    }
+  }
+}
