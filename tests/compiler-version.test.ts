@@ -111,7 +111,7 @@ describe.each(['4.9.4', '5.9.3'])('TypeScript %s through the public CLI', versio
         }),
       })]);
       expect(facts.functions[0].predicate.status).toBe('unsupported');
-      for (const args of [['concepts', dir], ['compare', dir, 'primitive', 'reversed', '--assume-same-input']]) {
+      for (const args of [['concepts', dir], ['concepts', dir, '--file', 'a.ts'], ['compare', dir, 'primitive', 'reversed', '--assume-same-input']]) {
         const result = run(...args, ...selection);
         expect(result.status).toBe(1);
         expect(result.stdout).toBe('');

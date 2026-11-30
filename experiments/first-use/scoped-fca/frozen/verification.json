@@ -1,0 +1,130 @@
+{
+  "revision": "3bdaafe4b5ecde577fe9b5c69a5d1819e37c4ccb",
+  "compiler": {
+    "requested": "4.9.4",
+    "used": "4.9.4"
+  },
+  "config": "packages/excalidraw/tsconfig.json",
+  "files": 370,
+  "scannedFunctions": 4475,
+  "diagnostics": 0,
+  "selectedIds": [
+    "eraser/index.ts:1037:<anonymous>",
+    "eraser/index.ts:1226:<anonymous>",
+    "eraser/index.ts:1622:<anonymous>",
+    "eraser/index.ts:1756:startPath",
+    "eraser/index.ts:1884:addPointToPath",
+    "eraser/index.ts:2079:updateElementsToBeErased",
+    "eraser/index.ts:2247:<anonymous>",
+    "eraser/index.ts:2694:<anonymous>",
+    "eraser/index.ts:5178:endPath",
+    "eraser/index.ts:5334:eraserTest"
+  ],
+  "counts": {
+    "objects": 10,
+    "attributes": 63,
+    "incidences": 88
+  },
+  "limits": {
+    "maxObjects": 128,
+    "maxAttributes": 64,
+    "maxConcepts": 256
+  },
+  "truncated": false,
+  "formalConcepts": 25,
+  "candidates": 12,
+  "matchedDeclarations": 56,
+  "outsideModuleDeclarations": 51,
+  "outsideExample": {
+    "type": {
+      "id": "../math/src/types.ts:667:GlobalPoint",
+      "name": "GlobalPoint",
+      "evidence": {
+        "file": "../math/src/types.ts",
+        "symbol": "GlobalPoint",
+        "start": {
+          "line": 34,
+          "column": 1,
+          "offset": 667
+        },
+        "end": {
+          "line": 36,
+          "column": 3,
+          "offset": 759
+        }
+      }
+    },
+    "property": {
+      "id": "../element/src/types.ts:2898:locked",
+      "name": "locked",
+      "evidence": {
+        "file": "../element/src/types.ts",
+        "symbol": "locked",
+        "start": {
+          "line": 80,
+          "column": 3,
+          "offset": 2898
+        },
+        "end": {
+          "line": 80,
+          "column": 19,
+          "offset": 2914
+        }
+      }
+    }
+  },
+  "inputLimit": {
+    "error": "Formal context exceeds limits: 11 objects / 66 attributes (limits 128/64)",
+    "compiler": {
+      "requested": "4.9.4",
+      "used": "4.9.4"
+    },
+    "stage": "input-limit",
+    "enumeratedConcepts": 0,
+    "limits": {
+      "maxConcepts": 256,
+      "maxObjects": 128,
+      "maxAttributes": 64
+    },
+    "functions": [
+      "../element/src/collision.ts:5446:intersectElementWithLineSegment",
+      "eraser/index.ts:1037:<anonymous>",
+      "eraser/index.ts:1226:<anonymous>",
+      "eraser/index.ts:1622:<anonymous>",
+      "eraser/index.ts:1756:startPath",
+      "eraser/index.ts:1884:addPointToPath",
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:2247:<anonymous>",
+      "eraser/index.ts:2694:<anonymous>",
+      "eraser/index.ts:5178:endPath",
+      "eraser/index.ts:5334:eraserTest"
+    ],
+    "counts": {
+      "objects": 11,
+      "attributes": 66,
+      "incidences": 99
+    }
+  },
+  "prefix": {
+    "counts": {
+      "objects": 10,
+      "attributes": 63,
+      "incidences": 88
+    },
+    "limits": {
+      "maxConcepts": 3,
+      "maxObjects": 128,
+      "maxAttributes": 64
+    },
+    "truncated": true,
+    "emitted": [
+      "formal-0",
+      "formal-1",
+      "formal-2"
+    ]
+  },
+  "writerFiles": {
+    "functions.json": "79f08f7665bb8c072b89e63b40d80cd7d64939ffe3e57f828c49e45a488abc58",
+    "candidates.json": "afea2ca64295ba2b89faead5c3e5f41cd3bec28fc8fa7b8edadd01115ddc4b8c"
+  }
+}

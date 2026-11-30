@@ -1,0 +1,163 @@
+[
+  {
+    "id": "formal-1",
+    "extent": [
+      "eraser/index.ts:1037:<anonymous>",
+      "eraser/index.ts:1756:startPath",
+      "eraser/index.ts:1884:addPointToPath",
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:5178:endPath"
+    ],
+    "intent": [
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-2",
+    "extent": [
+      "eraser/index.ts:1037:<anonymous>",
+      "eraser/index.ts:1622:<anonymous>",
+      "eraser/index.ts:2079:updateElementsToBeErased"
+    ],
+    "intent": [
+      "type:packages/excalidraw/components/App.tsx:14878:App"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-3",
+    "extent": [
+      "eraser/index.ts:1037:<anonymous>",
+      "eraser/index.ts:2079:updateElementsToBeErased"
+    ],
+    "intent": [
+      "type:packages/excalidraw/components/App.tsx:14878:App",
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-4",
+    "extent": [
+      "eraser/index.ts:1756:startPath",
+      "eraser/index.ts:1884:addPointToPath",
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:5178:endPath"
+    ],
+    "intent": [
+      "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-5",
+    "extent": [
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:2247:<anonymous>",
+      "eraser/index.ts:5334:eraserTest"
+    ],
+    "intent": [
+      "type:packages/math/src/types.ts:667:GlobalPoint"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-6",
+    "extent": [
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:2694:<anonymous>"
+    ],
+    "intent": [
+      "type:packages/element/src/types.ts:6769:NonDeletedExcalidrawElement"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-7",
+    "extent": [
+      "eraser/index.ts:1884:addPointToPath",
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:5334:eraserTest"
+    ],
+    "intent": [
+      "type:node_modules/typescript/lib/lib.es5.d.ts:58413:Array"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-8",
+    "extent": [
+      "eraser/index.ts:1884:addPointToPath",
+      "eraser/index.ts:2079:updateElementsToBeErased"
+    ],
+    "intent": [
+      "returns:string[]",
+      "type:node_modules/typescript/lib/lib.es5.d.ts:58413:Array",
+      "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-12",
+    "extent": [
+      "eraser/index.ts:1756:startPath",
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:5178:endPath"
+    ],
+    "intent": [
+      "property:packages/excalidraw/eraser/index.ts:900:elementsToErase",
+      "type:node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set",
+      "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-13",
+    "extent": [
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:5178:endPath"
+    ],
+    "intent": [
+      "property:packages/excalidraw/eraser/index.ts:900:elementsToErase",
+      "property:packages/excalidraw/eraser/index.ts:969:groupsToErase",
+      "type:node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set",
+      "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-17",
+    "extent": [
+      "eraser/index.ts:2079:updateElementsToBeErased",
+      "eraser/index.ts:5334:eraserTest"
+    ],
+    "intent": [
+      "property:node_modules/typescript/lib/lib.es5.d.ts:58568:length",
+      "type:node_modules/typescript/lib/lib.es5.d.ts:58413:Array",
+      "type:packages/element/src/types.ts:6073:ExcalidrawElement",
+      "type:packages/math/src/types.ts:667:GlobalPoint"
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "formal-19",
+    "extent": [
+      "eraser/index.ts:1756:startPath",
+      "eraser/index.ts:5178:endPath"
+    ],
+    "intent": [
+      "property:node_modules/typescript/lib/lib.es2015.collection.d.ts:3583:clear",
+      "property:packages/excalidraw/eraser/index.ts:900:elementsToErase",
+      "returns:void",
+      "type:node_modules/typescript/lib/lib.es2015.collection.d.ts:3437:Set",
+      "type:packages/excalidraw/animated-trail.ts:737:AnimatedTrail",
+      "type:packages/excalidraw/eraser/index.ts:849:EraserTrail"
+    ],
+    "reviewStatus": "unreviewed"
+  }
+]

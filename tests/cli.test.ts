@@ -53,3 +53,30 @@ describe('CLI and project validation', () => {
     expect(execFileSync(process.execPath, ['dist/cli/index.js', '--help'], { encoding: 'utf8' })).toContain('ontosary scan');
   });
 });
+
+it('selects file and exact scan IDs as a union, including nested functions only when selected', () => {
+  const project = 'tests/fixtures';
+  const facts = scan(project);
+  const left = facts.functions.find(f => f.name === 'check' && f.evidence.file === 'a.ts')!;
+  const callback = facts.functions.find(f => f.name === '<anonymous>' && f.evidence.file === 'cases.ts')!;
+  const scoped = (...options: string[]) => run('concepts', project, ...options);
+  const shadow = selectFunction(facts, 'shadow');
+  expect(JSON.parse(scoped('--function-id', shadow.id).stdout).context.objects).toEqual([shadow.id]);
+  const one = JSON.parse(scoped('--function-id', callback.id).stdout);
+  expect(one.context.objects).toEqual([callback.id]);
+  const union = JSON.parse(scoped('--file', './a.ts', '--function-id', left.id, '--function-id', callback.id, '--file', 'a.ts').stdout);
+  expect(union.context.objects).toEqual([left.id, callback.id].sort());
+  expect(union.scope.counts.objects).toBe(2);
+  expect(union.scope.declarations).toEqual(expect.arrayContaining(left.properties));
+  expect(union.scope.functions).toContainEqual({ id: callback.id, evidence: callback.evidence });
+  expect(JSON.parse(scoped('--file', 'cases.ts').stdout).context.objects).toContain(callback.id);
+  const prefix = JSON.parse(scoped('--file', 'a.ts', '--file', 'b.ts', '--max-concepts', '1').stdout);
+  expect(prefix).toMatchObject({ truncated: true, limits: { maxConcepts: 1 }, concepts: [expect.anything()] });
+  for (const options of [['--file', 'missing.ts'], ['--file', 'a.ts', '--function-id', 'check'],
+    ['--function-id', callback.id + '0'], ['--max-concepts', '0'], ['--max-concepts', '257']]) {
+    const result = scoped(...options);
+    expect(result.status).toBe(1);
+    expect(result.stdout).toBe('');
+    expect(JSON.parse(result.stderr).error).toContain(options[0] === '--max-concepts' ? '--max-concepts' : options.at(-1)!);
+  }
+}, 60_000);
