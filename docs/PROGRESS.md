@@ -1,5 +1,7 @@
 # 현재 작업 상태 — 새 세션은 이 문서부터 읽기
 
+2026-12-03 [Vendure 취소 없는 환불 한 건](reviews/2026-12-03-vendure-refund-without-cancellation.md)에서 일반 검색으로 UI의 취소 선택부터 등록 핸들러까지 찾았다. 로컬 Admin API에서 취소 0·환불 1건, 기존 테스트 콜백의 155,880센트 수신과 Settled 반환, 주문 행 수량 2→2를 재현했다. Ontosary 대조와 참가 모델 호출은 0회다.
+
 2026-12-03 [주문 취소 없는 환불 추적 지시문](reviews/2026-12-03-vendure-refund-without-cancellation-instructions.md)을 작성했다. Vendure 한 사례에서 일반 검색 근거를 먼저 기록하고, 연결이 남을 때 기존 Ontosary의 도움을 대조한다. 사례 조사 결과는 아직 없다.
 
 2026-12-03 지우개 비교를 마감하고 [기존 미해결 업무 질문과 FCA 단서](reviews/2026-12-03-unresolved-domain-questions.md)를 대조했다. Vendure의 화면·서비스 메서드 네 개에서 후보 세 개를 확인했다. 다음 투자는 제안 단계다.

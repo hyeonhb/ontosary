@@ -1,0 +1,199 @@
+{
+  "before": {
+    "id": "T_1",
+    "type": "Regular",
+    "active": false,
+    "state": "PaymentSettled",
+    "nextStates": [
+      "PartiallyDelivered",
+      "Delivered",
+      "PartiallyShipped",
+      "Shipped",
+      "Cancelled",
+      "Modifying",
+      "ArrangingAdditionalPayment"
+    ],
+    "currencyCode": "USD",
+    "lines": [
+      {
+        "id": "T_1",
+        "quantity": 2,
+        "orderPlacedQuantity": 2,
+        "proratedUnitPriceWithTax": 155880
+      }
+    ],
+    "shippingLines": [
+      {
+        "id": "T_1",
+        "discountedPriceWithTax": 1000
+      }
+    ],
+    "payments": [
+      {
+        "id": "T_1",
+        "amount": 312760,
+        "method": "single-stage-refundable-payment-method",
+        "state": "Settled",
+        "transactionId": "12345",
+        "refunds": []
+      }
+    ]
+  },
+  "inputs": {
+    "refunds": [
+      {
+        "lines": [
+          {
+            "orderLineId": "T_1",
+            "quantity": 1
+          }
+        ],
+        "reason": "Customer request",
+        "paymentId": "T_1",
+        "amount": 155880,
+        "shipping": 0,
+        "adjustment": 0
+      }
+    ],
+    "cancel": {
+      "lines": [],
+      "orderId": "T_1",
+      "reason": "Customer request",
+      "cancelShipping": false
+    }
+  },
+  "requests": [
+    {
+      "name": "RefundOrder",
+      "variables": {
+        "input": {
+          "lines": [
+            {
+              "orderLineId": "T_1",
+              "quantity": 1
+            }
+          ],
+          "reason": "Customer request",
+          "paymentId": "T_1",
+          "amount": 155880,
+          "shipping": 0,
+          "adjustment": 0
+        }
+      }
+    }
+  ],
+  "server": {
+    "refundCalls": 1,
+    "cancelCalls": 0,
+    "input": {
+      "lines": [
+        {
+          "orderLineId": 1,
+          "quantity": 1
+        }
+      ],
+      "shipping": 0,
+      "adjustment": 0,
+      "amount": 155880,
+      "paymentId": 1,
+      "reason": "Customer request"
+    }
+  },
+  "callback": {
+    "calls": 1,
+    "orderId": 1,
+    "paymentId": 1,
+    "paymentTransactionId": "12345",
+    "method": "single-stage-refundable-payment-method",
+    "handlerCode": "single-stage-refundable-payment-method",
+    "input": {
+      "lines": [
+        {
+          "orderLineId": 1,
+          "quantity": 1
+        }
+      ],
+      "shipping": 0,
+      "adjustment": 0,
+      "amount": 155880,
+      "paymentId": 1,
+      "reason": "Customer request"
+    },
+    "amount": 155880,
+    "args": {},
+    "returned": {
+      "state": "Settled",
+      "transactionId": "abc123",
+      "metadata": {
+        "amount": 155880
+      }
+    }
+  },
+  "refundOrder": {
+    "id": "T_1",
+    "state": "Settled",
+    "items": 0,
+    "shipping": 0,
+    "adjustment": 0,
+    "transactionId": "abc123",
+    "paymentId": "T_1"
+  },
+  "after": {
+    "id": "T_1",
+    "type": "Regular",
+    "active": false,
+    "state": "PaymentSettled",
+    "nextStates": [
+      "PartiallyDelivered",
+      "Delivered",
+      "PartiallyShipped",
+      "Shipped",
+      "Cancelled",
+      "Modifying",
+      "ArrangingAdditionalPayment"
+    ],
+    "currencyCode": "USD",
+    "lines": [
+      {
+        "id": "T_1",
+        "quantity": 2,
+        "orderPlacedQuantity": 2,
+        "proratedUnitPriceWithTax": 155880
+      }
+    ],
+    "shippingLines": [
+      {
+        "id": "T_1",
+        "discountedPriceWithTax": 1000
+      }
+    ],
+    "payments": [
+      {
+        "id": "T_1",
+        "amount": 312760,
+        "method": "single-stage-refundable-payment-method",
+        "state": "Settled",
+        "transactionId": "12345",
+        "refunds": [
+          {
+            "id": "T_1",
+            "state": "Settled",
+            "total": 155880,
+            "reason": "Customer request",
+            "paymentId": "T_1",
+            "transactionId": "abc123",
+            "metadata": {
+              "amount": 155880
+            },
+            "lines": [
+              {
+                "orderLineId": "T_1",
+                "quantity": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
