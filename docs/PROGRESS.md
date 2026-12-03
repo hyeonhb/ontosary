@@ -1,5 +1,7 @@
 # 현재 작업 상태 — 새 세션은 이 문서부터 읽기
 
+2026-12-03 [주문 취소 없는 환불 추적 지시문](reviews/2026-12-03-vendure-refund-without-cancellation-instructions.md)을 작성했다. Vendure 한 사례에서 일반 검색 근거를 먼저 기록하고, 연결이 남을 때 기존 Ontosary의 도움을 대조한다. 사례 조사 결과는 아직 없다.
+
 2026-12-03 지우개 비교를 마감하고 [기존 미해결 업무 질문과 FCA 단서](reviews/2026-12-03-unresolved-domain-questions.md)를 대조했다. Vendure의 화면·서비스 메서드 네 개에서 후보 세 개를 확인했다. 다음 투자는 제안 단계다.
 
 2026-12-03 [지우개 작성자 비교 독립 리뷰](reviews/2026-12-03-excalidraw-fca-writer-judgment-independent-review.md)에서 두 공개 전 기록의 근거, 후보 전달 순서, 제출 원문 6건과 비용을 검산하고 PR #149를 병합했다. 이 한 쌍에서 후보 공개 뒤의 추가 탐색·판단 변경은 관측되지 않았다.

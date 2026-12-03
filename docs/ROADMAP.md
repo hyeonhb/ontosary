@@ -1,5 +1,7 @@
 # 단계별 계획
 
+2026-12-03 다음은 [Vendure 주문 취소 없는 환불 한 건](reviews/2026-12-03-vendure-refund-without-cancellation-instructions.md)이다. 화면부터 결제 핸들러까지 일반 검색으로 확인한 구간과 반복 탐색·미확인 구간을 근거로 다음 투자를 판단한다.
+
 2026-12-03 지우개 작성자 비교는 [독립 리뷰](reviews/2026-12-03-excalidraw-fca-writer-judgment-independent-review.md)로 마감했다. 다음 실증을 선정하기 전 [기존 미해결 업무 질문과 투자 선택지](reviews/2026-12-03-unresolved-domain-questions.md)를 검토한다.
 
 2026-12-03 다음 [작성자 비교](reviews/2026-12-03-excalidraw-fca-writer-judgment-instructions.md)는 공개 전 판단, 공개 직후 선택한 확인 대상, 원본 검증, 최종 문장 사이의 연결을 조사한다. 화살표의 후속 패치 관측은 11월 30일 회차로 마감했다.
