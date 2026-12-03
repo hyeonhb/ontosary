@@ -1,0 +1,11 @@
+{
+  "turn": 2,
+  "visible": "this.app.visibleElements.filter(",
+  "claim": "화면에 보이는 잠기지 않은 요소를 검사한다",
+  "reason": "번호가 붙은 86–88행에는 visibleElements와 잠금 필터의 본문이 보이며, 작성자가 직접 적중 대상을 같은 경로에 연결했다.",
+  "at": "2026-12-03T05:54:08.817096+00:00",
+  "checkpointTurn": 6,
+  "checkpointSha256": "f2942da0c34e97e6a38878a962d4121e70428d0dbc93b74e9d2ef2d9b56a8c4f",
+  "lastOutputTurn": 5,
+  "lastOutputSha256": "6fc8fb9b8007e4aacbda3af4645e73f2a9f785529ac88a2300665e3cef9b05cc"
+}
