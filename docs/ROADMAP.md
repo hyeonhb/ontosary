@@ -1,5 +1,7 @@
 # 단계별 계획
 
+2026-12-03 지우개 작성자 비교는 [독립 리뷰](reviews/2026-12-03-excalidraw-fca-writer-judgment-independent-review.md)로 마감했다. 다음 실증을 선정하기 전 [기존 미해결 업무 질문과 투자 선택지](reviews/2026-12-03-unresolved-domain-questions.md)를 검토한다.
+
 2026-12-03 다음 [작성자 비교](reviews/2026-12-03-excalidraw-fca-writer-judgment-instructions.md)는 공개 전 판단, 공개 직후 선택한 확인 대상, 원본 검증, 최종 문장 사이의 연결을 조사한다. 화살표의 후속 패치 관측은 11월 30일 회차로 마감했다.
 
 2026-11-30 [지우개 실증](reviews/2026-11-30-excalidraw-scoped-fca-instructions.md)에 후속 agent의 자발적 근거 탐색을 포함한다. 같은 변경 요청으로 시작해 저장소의 기록을 찾는지, 원본을 직접 확인하는지, 그 근거가 수정 판단에 쓰이는지 관측한다.
