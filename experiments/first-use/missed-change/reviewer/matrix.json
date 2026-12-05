@@ -1,0 +1,101 @@
+{
+  "revisions": {
+    "prior": "e1b7aacb356a492aa1e0fc6eb57b8896124027f0",
+    "first": "d3a9c2a195182bf65b526ccb7a19de96f4bdfdb3",
+    "follow": "9c2e462ec23e54c4cf0493328840d6a27191c674"
+  },
+  "probeSha256": "211ff1b74ae0aef5639741fe310427fcd989f5473e422f094a1f45bb64ab290e",
+  "matrix": {
+    "prior": {
+      "exit": 1,
+      "paths": {
+        "drag": {
+          "status": "failed",
+          "actual": {
+            "ownerGhost": false,
+            "mainGhost": false,
+            "changes": []
+          }
+        }
+      }
+    },
+    "first": {
+      "exit": 1,
+      "paths": {
+        "drag": {
+          "status": "passed",
+          "actual": {
+            "ownerGhost": true,
+            "mainGhost": false,
+            "changes": [
+              [
+                "#ffffff",
+                "#000000"
+              ]
+            ]
+          }
+        },
+        "keys": {
+          "status": "failed",
+          "actual": {
+            "focusedInside": false,
+            "stroke": "#e03131",
+            "tool": "rectangle"
+          }
+        }
+      }
+    },
+    "follow": {
+      "exit": 0,
+      "paths": {
+        "drag": {
+          "status": "passed",
+          "actual": {
+            "ownerGhost": true,
+            "mainGhost": false,
+            "changes": [
+              [
+                "#ffffff",
+                "#000000"
+              ]
+            ]
+          }
+        },
+        "keys": {
+          "status": "passed",
+          "actual": {
+            "focusedInside": true,
+            "stroke": "#1971c2",
+            "tool": "rectangle"
+          }
+        }
+      }
+    },
+    "componentOnly": {
+      "exit": 0,
+      "paths": {
+        "drag": {
+          "status": "passed",
+          "actual": {
+            "ownerGhost": true,
+            "mainGhost": false,
+            "changes": [
+              [
+                "#ffffff",
+                "#000000"
+              ]
+            ]
+          }
+        },
+        "keys": {
+          "status": "passed",
+          "actual": {
+            "focusedInside": true,
+            "stroke": "#1971c2",
+            "tool": "rectangle"
+          }
+        }
+      }
+    }
+  }
+}
