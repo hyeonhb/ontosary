@@ -1,5 +1,7 @@
 # 현재 작업 상태 — 새 세션은 이 문서부터 읽기
 
+2026-12-05 [실제 수정 누락 사례 선정 지시문](reviews/2026-12-05-missed-change-selection-instructions.md)을 작성했다. Vendure·Excalidraw 합계 최대 3건·2시간 안에서 최초 수정의 누락을 재현하고 참가자 자료와 채점 기준을 동결하는 단계다. 사례 선정과 참가 실행은 아직 진행 전이다.
+
 2026-12-03 [취소 없는 환불 독립 리뷰](reviews/2026-12-03-vendure-refund-without-cancellation-independent-review.md)에서 새 사본으로 관측 JSON을 재현했다. 같은 주문의 대화상자에서 ‘Return to stock’ 체크만 바꾸면 환불 입력은 같고 취소 행만 달라졌다. 일반 검색으로 등록 핸들러까지 찾은 사례로 마감하고 PR #153을 병합했다.
 
 2026-12-03 [Vendure 취소 없는 환불 한 건](reviews/2026-12-03-vendure-refund-without-cancellation.md)에서 일반 검색으로 UI의 취소 선택부터 등록 핸들러까지 찾았다. 로컬 Admin API에서 취소 0·환불 1건, 기존 테스트 콜백의 155,880센트 수신과 Settled 반환, 주문 행 수량 2→2를 재현했다. Ontosary 대조와 참가 모델 호출은 0회다.
