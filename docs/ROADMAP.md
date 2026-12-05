@@ -1,5 +1,7 @@
 # 단계별 계획
 
+2026-12-05 다음은 [실제 수정 누락 사례 선정](reviews/2026-12-05-missed-change-selection-instructions.md)이다. 첫 수정 직후와 후속 수정 직후의 동작으로 정답을 고정한다. 준비 결과를 리뷰한 뒤 일반 조사와 단순 속성 그룹·FCA 비교의 실행 여부를 결정한다.
+
 2026-12-03 다음은 [Vendure 주문 취소 없는 환불 한 건](reviews/2026-12-03-vendure-refund-without-cancellation-instructions.md)이다. 화면부터 결제 핸들러까지 일반 검색으로 확인한 구간과 반복 탐색·미확인 구간을 근거로 다음 투자를 판단한다.
 
 2026-12-03 지우개 작성자 비교는 [독립 리뷰](reviews/2026-12-03-excalidraw-fca-writer-judgment-independent-review.md)로 마감했다. 다음 실증을 선정하기 전 [기존 미해결 업무 질문과 투자 선택지](reviews/2026-12-03-unresolved-domain-questions.md)를 검토한다.
